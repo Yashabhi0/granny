@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>A conversation with Margaret | CarePractice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="CarePractice home"><span class="brandmark" aria-hidden="true">✳</span>CarePractice</a>
+      <div class="header-right">
+        <button id="reset" class="quiet" hidden>Restart</button>
+        <button id="pause" class="outline">Pause</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <p class="eyebrow">Person-centred care practice</p>
+        <h1>A conversation with Margaret</h1>
+        <p>Explore what matters to Margaret and let her set the pace.</p>
+      </div>
+      <div class="time"><span>Session time</span><strong id="clock">00:00</strong></div>
+    </div>
+
+    <section class="panel feedback" id="feedback" aria-labelledby="feedback-title" hidden></section>
+    <div class="layout" id="layout">
+      <section class="resident panel" aria-labelledby="resident-title">
+        <div class="portrait">
+          <img src="margaret.jpg" alt="Portrait of fictional resident Margaret">
+          <div class="portrait-shade"></div>
+          <div class="portrait-bottom"><h2 id="resident-title">Margaret</h2><p>82 years old · Mild memory loss</p></div>
+        </div>
+        <div class="resident-info">
+          <h3>“I’m not quite ready for a shower.”</h3>
+          <p>Margaret thinks she may have already washed today. She values her independence and may have concerns about the cold, undressing or being helped.</p>
+          <details class="privacy-note">
+            <summary>How your session data is handled</summary>
+            <p>Use fictional names and practice dialogue. CarePractice does not store recordings or transcripts. Your browser’s speech service may process microphone audio and synthesised speech.</p>
+            <p id="privacy-provider">The built-in simulation processes dialogue in this browser.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="conversation panel" aria-labelledby="conv-title">
+        <div class="conv-head">
+          <div><h2 id="conv-title">Conversation</h2><p id="status" role="status">Ready to begin</p></div>
+          <button class="quiet" id="sound" aria-pressed="true">Sound on</button>
+        </div>
+        <div id="empty" class="empty">
+          <h3>Meet Margaret</h3>
+          <p>Introduce yourself, find out how she’s feeling and make room for her to say no.</p>
+          <button id="start" class="primary">Start conversation</button>
+          <p class="small" id="start-disclosure">Use fictional details. Your browser may send microphone audio to its speech service.</p>
+        </div>
+        <div id="messages" class="messages" role="log" aria-label="Live transcript" tabindex="0" hidden></div>
+        <div id="pause-panel" class="pause-panel" hidden>
+          <h3 id="pause-title" tabindex="-1">Session paused</h3>
+          <p id="pause-detail"></p>
+          <div class="pause-actions">
+            <button id="resume" class="primary">Resume conversation</button>
+            <button id="end-pause" class="outline">End session</button>
+          </div>
+        </div>
+        <div id="controls" class="controls" hidden>
+          <div class="voicebar">
+            <button id="mic" class="mic" aria-label="Start listening" aria-pressed="false"><span class="mic-icon" aria-hidden="true"></span></button>
+            <div class="voice-label"><strong id="mic-label">Tap to speak</strong><span id="mic-hint">You can interrupt Margaret with the microphone.</span></div>
+            <div class="wave" id="wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+            <button id="stop-voice" class="quiet" hidden>Stop voice</button>
+          </div>
+          <form id="text-form">
+            <label for="input" class="sr-only">Type your response</label>
+            <input id="input" autocomplete="off" maxlength="1200" placeholder="Or type your response…">
+            <button id="send" type="submit" class="send" aria-label="Send response">↑</button>
+          </form>
+          <p id="error" class="error" role="status"></p>
+        </div>
+        <div class="conv-footer">
+          <span>Empathy · Consent · Dignity</span>
+          <button id="finish" class="outline" disabled>End &amp; reflect</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer><span>CarePractice</span><span>Fictional training scenario</span></footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>

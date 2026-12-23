@@ -1,0 +1,17 @@
+{
+  "name": "carepractice-margaret",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node --env-file-if-exists=.env server.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.0"
+  }
+}
